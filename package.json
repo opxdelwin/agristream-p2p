@@ -1,0 +1,31 @@
+{
+  "name": "agristream-p2p",
+  "version": "1.0.0",
+  "description": "SAP BTP Capstone Project — Procure-to-Pay (P2P) Purchase Requisition Management System for AgriStream Foods Pvt. Ltd.",
+  "repository": "https://github.com/delwinmathew/agristream-p2p",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "@sap/cds": "^8.9.9",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^1",
+    "@sap/cds-dk": "^8.9.18"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch": "cds watch",
+    "deploy": "cds deploy --to sqlite:agristream.db"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "url": "db.sqlite"
+        }
+      }
+    }
+  }
+}
